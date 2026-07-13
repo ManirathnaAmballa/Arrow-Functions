@@ -1,0 +1,292 @@
+/* ===========================
+   GOOGLE FONT & RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+
+    background:
+    linear-gradient(rgba(9,32,63,0.55),rgba(20,60,110,0.55)),
+    url("./images/world-map.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+
+/* ===========================
+   MAIN CONTAINER
+=========================== */
+
+.container{
+
+    width:460px;
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,0.25);
+
+    border-radius:25px;
+
+    padding:35px;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.35);
+
+    animation:fadeIn .8s ease;
+}
+
+/* ===========================
+   HEADING
+=========================== */
+
+h1{
+
+    text-align:center;
+
+    color:white;
+
+    font-size:32px;
+
+    font-weight:700;
+
+    margin-bottom:30px;
+
+    letter-spacing:1px;
+
+    text-shadow:
+    2px 2px 10px rgba(0,0,0,.35);
+}
+
+/* ===========================
+   INPUT SECTIONS
+=========================== */
+
+.input-box{
+
+    margin-bottom:22px;
+
+}
+
+label{
+
+    display:block;
+
+    color:white;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    margin-bottom:8px;
+
+}
+
+/* ===========================
+   SWAP ICON
+=========================== */
+
+.swap{
+
+    text-align:center;
+
+    font-size:35px;
+
+    color:white;
+
+    margin:15px 0;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.swap:hover{
+
+    transform:rotate(180deg);
+
+}
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+/* ===========================
+   INPUT BOXES
+=========================== */
+
+input,
+select{
+
+    width:100%;
+
+    padding:15px 18px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,0.92);
+
+    font-size:16px;
+
+    color:#333;
+
+    transition:.35s;
+}
+
+input::placeholder{
+
+    color:#888;
+
+}
+
+input:hover,
+select:hover{
+
+    transform:translateY(-2px);
+
+}
+
+input:focus,
+select:focus{
+
+    background:#fff;
+
+    box-shadow:
+    0 0 15px rgba(0,255,255,.35);
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+button{
+
+    width:100%;
+
+    padding:16px;
+
+    margin-top:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:white;
+
+    background:
+    linear-gradient(135deg,#00c6ff,#0072ff);
+
+    transition:.35s;
+
+    letter-spacing:1px;
+}
+
+button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 15px 30px rgba(0,114,255,.45);
+
+}
+
+button:active{
+
+    transform:scale(.98);
+
+}
+
+/* ===========================
+   RESULT BOX
+=========================== */
+
+#result{
+
+    margin-top:25px;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.92);
+
+    color:#0072ff;
+
+    font-size:20px;
+
+    font-weight:700;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.18);
+
+}
+
+/* ===========================
+   SCROLL BAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#00c6ff;
+
+    border-radius:20px;
+
+}

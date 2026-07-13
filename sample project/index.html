@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Sun -->
+    <div class="sun"></div>
+
+    <!-- Clouds -->
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+    <div class="cloud cloud3"></div>
+
+    <!-- Birds -->
+    <div class="bird bird1">🕊️</div>
+    <div class="bird bird2">🕊️</div>
+
+    <!-- Rainbow -->
+    <div class="rainbow"></div>
+
+    <!-- Stars -->
+    <div class="star star1">⭐</div>
+    <div class="star star2">✨</div>
+    <div class="star star3">⭐</div>
+
+    <!-- Main Container -->
+
+    <div class="container">
+
+        <h1>🌤 Weather App 🌈</h1>
+
+        <p class="welcome">
+            Find the weather of any city instantly ☀️
+        </p>
+
+        <label for="city">
+            🏙 Enter City Name
+        </label>
+
+        <input
+            type="text"
+            id="city"
+            placeholder="Example : Hyderabad">
+
+        <button onclick="showdata()">
+
+            🔍 Get Weather
+
+        </button>
+
+        <div id="main"></div>
+
+    </div>
+
+    <!-- Grass -->
+
+    <div class="grass"></div>
+
+    <script src="./index.js"></script>
+
+</body>
+
+</html>
